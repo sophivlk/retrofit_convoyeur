@@ -5,13 +5,15 @@
 
 *< Version 1.0 >*
 
-*< jj/mm/aaaa >*
+*< 01/12/2026 >*
 
 ### Auteurs
 
-*< Equipe  et logo>*
+*< R.E.T.R.O.T.A.P.I.S. : Réanimation Électronique d'un Truc Roulant Obsolète Transformé en Appareil Presque Intelligent et Saucisse>*
 
-*< Listez les auteurs >*
+Laurène Bernier 
+Sophia Loukili
+Yanis Cousseau
 
 ## 1. Équipe
 
@@ -23,8 +25,7 @@
 
 ### 2.1. Description du produit
 
-*< Décrivez le produit fini attendu. Montrer clairement quels sont les besoins et comment le produit fini va répondre à ces besoins. >*
-
+*< Décrivez le produit fini attendu. Montrer clairement quels sont les besoins et comment le produit fini va répondre à ces besoins. >
 ### 2.2. Fonctionnalités
 
 *< Décrivez les différentes fonctionnalités (nom, description, etc.) de votre produit. >*
