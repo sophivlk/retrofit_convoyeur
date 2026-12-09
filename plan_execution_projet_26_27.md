@@ -19,6 +19,12 @@ Yanis Cousseau
 
 *< Listez les membres de votre équipe. Lister les compétences de chaque des membres de l’équipe et mettre en avant les points différenciant de chacun. >*
 
+Laurène : Regard neuf sur le monde des automates industriel, CAO
+
+Sophia : Connaissance des bus de terrain utilisés (modbus), électronique (design de PCB) et commandes
+
+Yanis : Familiarité avec les automates industriels, électronique, câblage
+
 *< Identifiez un membre pour chaque période qui aura la charge de s’assurer de la bonne avancée du projet (ce n’est pas le chef de projet, mais plus un « coach » qui s’assurera que l’équipe fonctionne bien). Ce coach doit être différent à chaque période. >*
 
 ## 2. Projet
