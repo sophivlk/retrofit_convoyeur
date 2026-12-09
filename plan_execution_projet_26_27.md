@@ -25,12 +25,18 @@ Yanis Cousseau
 
 ### 2.1. Description du produit
 
+Actuellement, la maquette sur laquelle nous allons travailler n'est pas utilisée car les moyens de programation de cette dernière sont dépassés et inadaptés à une formation de systèmes embarqués.
+Le projet consiste donc à rendre possible le pilotage et la lecture d'informations depuis une interface basse tension 3,3V afin de pouvoir y connecter un microcontrôleur ou  un FPGA.
 *< Décrivez le produit fini attendu. Montrer clairement quels sont les besoins et comment le produit fini va répondre à ces besoins. >
 ### 2.2. Fonctionnalités
 
-*< Décrivez les différentes fonctionnalités (nom, description, etc.) de votre produit. >*
+Pilotage 3,3V : Rendre possible le pilotage des différents actuateurs de la maquette via un connecteur. Une adaptation de tension sera nécessaire car le système industriel utilise une tension de 24V.
 
-*< Priorisez ces fonctionnalités par ordre d’importance pour le produit. >*
+Acquisition 3,3V : Rendre accessible les entrées du systèmes (capteurs inductif) via un connecteur 3,3V. (pareil adaptation de tension nécessaire)
+
+Acquisition RFID : Rendre accessible via un protocole "classique" (i2c, uart, spi) les différents lecteurs RFID. (actuellement protocole propriétaire pas/peu documenté)
+
+Pilotage pupitre : Rendre accessible via un protocole "classique" la console du pupitre (protocole inconnu à ce stade)
 
 ### 2.3. Exigences opérationnelles
 
