@@ -1,4 +1,3 @@
-***< Remplissez ou supprimer les parties encadrées par *< ... >* >***
 
 
 # Plan d’exécution du Projet
@@ -9,23 +8,20 @@ Version 1.0
 
 ### Auteurs
 
-*< R.E.T.R.O.T.A.P.I.S. : Réanimation Électronique d'un Truc Roulant Obsolète Transformé en Appareil Presque Intelligent et Saucisse>*
+*< R.E.T.R.O. : Réanimation Électronique d'un Truc Roulant Obsolète>*
 
-Laurène Bernier 
 Sophia Loukili
 Yanis Cousseau
+Laurène Bernier 
 
 ## 1. Équipe
-
-*< Listez les membres de votre équipe. Lister les compétences de chaque des membres de l’équipe et mettre en avant les points différenciant de chacun. >*
-
-Laurène : Regard neuf sur le monde des automates industriel, CAO
 
 Sophia : Connaissance des bus de terrain utilisés (modbus), électronique (design de PCB) et commandes
 
 Yanis : Familiarité avec les automates industriels, électronique, câblage
 
-*< Identifiez un membre pour chaque période qui aura la charge de s’assurer de la bonne avancée du projet (ce n’est pas le chef de projet, mais plus un « coach » qui s’assurera que l’équipe fonctionne bien). Ce coach doit être différent à chaque période. >*
+Laurène : Regard neuf sur le monde des automates industriel, CAO
+
 
 | Période | Coach |
 | :--- | :---: |
@@ -55,13 +51,11 @@ Acquisition RFID : Rendre accessible via un protocole "classique" (i2c, uart, sp
 
 Pilotage pupitre : Rendre accessible via un protocole "classique" la console du pupitre (protocole inconnu à ce stade)
 
-*< Définissez les exigences opérationnelles de votre produit en quantifiant les objectifs à atteindre. Les clients utiliseront ces objectifs pour valider la conformité de votre produit (et votre projet). Organiser cette partie en identifiant de manière unique chaque exigence unitaire. >*
 
 ### 2.4. Plan de validation
 
 Pour valider les exigences, nous développerons un programme sur microcontrôleur ou FPGA qui permettra de contrôler les actionneurs et les composants RFID.
 
-*< Définissez votre plan de validation du produit pour démontrer que le produit répond bien aux attentes du client. Vous devez définir les procédures de test et les démonstrations d’usage prévus pour valider les exigences définies avant. >*
 
 ## 3. Planning du projet
 ### 3.1. Jalons et délivrables
@@ -78,7 +72,6 @@ Interfaçage/Adaptateur FIPIO/UART/I2C
 Du 3 mai au 28 mai :
 Développement des outils de validations.
 
-*< Rappelez les dates importantes du projet (périodes, revues, etc.) et les délivrables attendus : ce document, la documentation finale, code, etc. >*
 
 ### 3.2. Planning de la première période
 
@@ -94,9 +87,8 @@ Développement des outils de validations.
 | F4 | Prise en main de l'écran du pupitre | Comprendre et faire fonctionner l'écran de la console du pupitre | Un affichage est obtenu sur l'écran du pupitre | Incertaine (protocole inconnu à ce stade) |
 | F5 | Début d'investigation des protocoles | Commencer à investiguer le protocole du RFID et celui du pupitre | Les observations sur les deux protocoles sont consignées par écrit | Incertaine |
 
-*Les durées ne sont pas encore estimées : l'équipe les fixera à la fin de la séance du 14 janvier.* **[à confirmer]**
 
-#### Décomposition en tâches **[proposition à ajuster par l'équipe]**
+#### Décomposition en tâches 
 
 - **F1 et F2** : relever les signaux d'entrée et de sortie de la maquette → concevoir le schéma de la carte → réaliser la carte → la tester sur la maquette.
 - **F3, F4 et F5** : examiner le matériel existant (lecteurs RFID, console du pupitre) → observer ce qui est échangé → consigner les observations → tenter de faire fonctionner chaque élément.
